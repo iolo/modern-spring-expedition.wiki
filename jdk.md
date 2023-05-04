@@ -1,6 +1,6 @@
 ### windows
 
-### scoop
+#### scoop
 
 ```console
 $ scoop bucket add java
@@ -8,7 +8,7 @@ $ scoop install openjdk@17
 ```
 see https://github.com/ScoopInstaller/Java/wiki
 
-### choco
+#### choco
 
 ```
 $ choco install openjdk --version=17.0
