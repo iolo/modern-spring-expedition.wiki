@@ -1,5 +1,561 @@
 ### boot + jar + web
 
+#### dependencies
+
+```console
+$ cd demo_boot3.0.6_gradle_groovy_java17_jar__web
+$ ./gradlew dependencies
+```
+
+```log
+> Task :dependencies
+
+------------------------------------------------------------
+Root project 'demo'
+------------------------------------------------------------
+
+annotationProcessor - Annotation processors and their dependencies for source set 'main'.
+No dependencies
+
+apiElements - API elements for main. (n)
+No dependencies
+
+archives - Configuration for archive artifacts. (n)
+No dependencies
+
+bootArchives - Configuration for Spring Boot archive artifacts. (n)
+No dependencies
+
+compileClasspath - Compile classpath for source set 'main'.
+\--- org.springframework.boot:spring-boot-starter-web -> 3.0.6
+     +--- org.springframework.boot:spring-boot-starter:3.0.6
+     |    +--- org.springframework.boot:spring-boot:3.0.6
+     |    |    +--- org.springframework:spring-core:6.0.8
+     |    |    |    \--- org.springframework:spring-jcl:6.0.8
+     |    |    \--- org.springframework:spring-context:6.0.8
+     |    |         +--- org.springframework:spring-aop:6.0.8
+     |    |         |    +--- org.springframework:spring-beans:6.0.8
+     |    |         |    |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |         +--- org.springframework:spring-core:6.0.8 (*)
+     |    |         \--- org.springframework:spring-expression:6.0.8
+     |    |              \--- org.springframework:spring-core:6.0.8 (*)
+     |    +--- org.springframework.boot:spring-boot-autoconfigure:3.0.6
+     |    |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+     |    +--- org.springframework.boot:spring-boot-starter-logging:3.0.6
+     |    |    +--- ch.qos.logback:logback-classic:1.4.7
+     |    |    |    +--- ch.qos.logback:logback-core:1.4.7
+     |    |    |    \--- org.slf4j:slf4j-api:2.0.4 -> 2.0.7
+     |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.19.0
+     |    |    |    +--- org.slf4j:slf4j-api:1.7.36 -> 2.0.7
+     |    |    |    \--- org.apache.logging.log4j:log4j-api:2.19.0
+     |    |    \--- org.slf4j:jul-to-slf4j:2.0.7
+     |    |         \--- org.slf4j:slf4j-api:2.0.7
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    \--- org.yaml:snakeyaml:1.33
+     +--- org.springframework.boot:spring-boot-starter-json:3.0.6
+     |    +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+     |    +--- org.springframework:spring-web:6.0.8
+     |    |    +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    |    \--- io.micrometer:micrometer-observation:1.10.6
+     |    |         \--- io.micrometer:micrometer-commons:1.10.6
+     |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2 (c)
+     |    |    |         \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2 (c)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2
+     |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |         \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     +--- org.springframework.boot:spring-boot-starter-tomcat:3.0.6
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     |    +--- org.apache.tomcat.embed:tomcat-embed-el:10.1.8
+     |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:10.1.8
+     |         \--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     +--- org.springframework:spring-web:6.0.8 (*)
+     \--- org.springframework:spring-webmvc:6.0.8
+          +--- org.springframework:spring-aop:6.0.8 (*)
+          +--- org.springframework:spring-beans:6.0.8 (*)
+          +--- org.springframework:spring-context:6.0.8 (*)
+          +--- org.springframework:spring-core:6.0.8 (*)
+          +--- org.springframework:spring-expression:6.0.8 (*)
+          \--- org.springframework:spring-web:6.0.8 (*)
+
+compileOnly - Compile only dependencies for source set 'main'. (n)
+No dependencies
+
+default - Configuration for default artifacts. (n)
+No dependencies
+
+developmentOnly - Configuration for development-only dependencies such as Spring Boot's DevTools.
+No dependencies
+
+implementation - Implementation only dependencies for source set 'main'. (n)
+\--- org.springframework.boot:spring-boot-starter-web (n)
+
+mainSourceElements - List of source directories contained in the Main SourceSet. (n)
+No dependencies
+
+productionRuntimeClasspath
+\--- org.springframework.boot:spring-boot-starter-web -> 3.0.6
+     +--- org.springframework.boot:spring-boot-starter:3.0.6
+     |    +--- org.springframework.boot:spring-boot:3.0.6
+     |    |    +--- org.springframework:spring-core:6.0.8
+     |    |    |    \--- org.springframework:spring-jcl:6.0.8
+     |    |    \--- org.springframework:spring-context:6.0.8
+     |    |         +--- org.springframework:spring-aop:6.0.8
+     |    |         |    +--- org.springframework:spring-beans:6.0.8
+     |    |         |    |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |         +--- org.springframework:spring-core:6.0.8 (*)
+     |    |         \--- org.springframework:spring-expression:6.0.8
+     |    |              \--- org.springframework:spring-core:6.0.8 (*)
+     |    +--- org.springframework.boot:spring-boot-autoconfigure:3.0.6
+     |    |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+     |    +--- org.springframework.boot:spring-boot-starter-logging:3.0.6
+     |    |    +--- ch.qos.logback:logback-classic:1.4.7
+     |    |    |    +--- ch.qos.logback:logback-core:1.4.7
+     |    |    |    \--- org.slf4j:slf4j-api:2.0.4 -> 2.0.7
+     |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.19.0
+     |    |    |    +--- org.slf4j:slf4j-api:1.7.36 -> 2.0.7
+     |    |    |    \--- org.apache.logging.log4j:log4j-api:2.19.0
+     |    |    \--- org.slf4j:jul-to-slf4j:2.0.7
+     |    |         \--- org.slf4j:slf4j-api:2.0.7
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    \--- org.yaml:snakeyaml:1.33
+     +--- org.springframework.boot:spring-boot-starter-json:3.0.6
+     |    +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+     |    +--- org.springframework:spring-web:6.0.8
+     |    |    +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    |    \--- io.micrometer:micrometer-observation:1.10.6
+     |    |         \--- io.micrometer:micrometer-commons:1.10.6
+     |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2 (c)
+     |    |    |         \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2 (c)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2
+     |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |         \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     +--- org.springframework.boot:spring-boot-starter-tomcat:3.0.6
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     |    +--- org.apache.tomcat.embed:tomcat-embed-el:10.1.8
+     |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:10.1.8
+     |         \--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     +--- org.springframework:spring-web:6.0.8 (*)
+     \--- org.springframework:spring-webmvc:6.0.8
+          +--- org.springframework:spring-aop:6.0.8 (*)
+          +--- org.springframework:spring-beans:6.0.8 (*)
+          +--- org.springframework:spring-context:6.0.8 (*)
+          +--- org.springframework:spring-core:6.0.8 (*)
+          +--- org.springframework:spring-expression:6.0.8 (*)
+          \--- org.springframework:spring-web:6.0.8 (*)
+
+runtimeClasspath - Runtime classpath of source set 'main'.
+\--- org.springframework.boot:spring-boot-starter-web -> 3.0.6
+     +--- org.springframework.boot:spring-boot-starter:3.0.6
+     |    +--- org.springframework.boot:spring-boot:3.0.6
+     |    |    +--- org.springframework:spring-core:6.0.8
+     |    |    |    \--- org.springframework:spring-jcl:6.0.8
+     |    |    \--- org.springframework:spring-context:6.0.8
+     |    |         +--- org.springframework:spring-aop:6.0.8
+     |    |         |    +--- org.springframework:spring-beans:6.0.8
+     |    |         |    |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         |    \--- org.springframework:spring-core:6.0.8 (*)
+     |    |         +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |         +--- org.springframework:spring-core:6.0.8 (*)
+     |    |         \--- org.springframework:spring-expression:6.0.8
+     |    |              \--- org.springframework:spring-core:6.0.8 (*)
+     |    +--- org.springframework.boot:spring-boot-autoconfigure:3.0.6
+     |    |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+     |    +--- org.springframework.boot:spring-boot-starter-logging:3.0.6
+     |    |    +--- ch.qos.logback:logback-classic:1.4.7
+     |    |    |    +--- ch.qos.logback:logback-core:1.4.7
+     |    |    |    \--- org.slf4j:slf4j-api:2.0.4 -> 2.0.7
+     |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.19.0
+     |    |    |    +--- org.slf4j:slf4j-api:1.7.36 -> 2.0.7
+     |    |    |    \--- org.apache.logging.log4j:log4j-api:2.19.0
+     |    |    \--- org.slf4j:jul-to-slf4j:2.0.7
+     |    |         \--- org.slf4j:slf4j-api:2.0.7
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    \--- org.yaml:snakeyaml:1.33
+     +--- org.springframework.boot:spring-boot-starter-json:3.0.6
+     |    +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+     |    +--- org.springframework:spring-web:6.0.8
+     |    |    +--- org.springframework:spring-beans:6.0.8 (*)
+     |    |    +--- org.springframework:spring-core:6.0.8 (*)
+     |    |    \--- io.micrometer:micrometer-observation:1.10.6
+     |    |         \--- io.micrometer:micrometer-commons:1.10.6
+     |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2 (c)
+     |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2 (c)
+     |    |    |         \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2 (c)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2
+     |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2
+     |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     |    \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2
+     |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+     |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+     |         \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+     +--- org.springframework.boot:spring-boot-starter-tomcat:3.0.6
+     |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+     |    +--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     |    +--- org.apache.tomcat.embed:tomcat-embed-el:10.1.8
+     |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:10.1.8
+     |         \--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+     +--- org.springframework:spring-web:6.0.8 (*)
+     \--- org.springframework:spring-webmvc:6.0.8
+          +--- org.springframework:spring-aop:6.0.8 (*)
+          +--- org.springframework:spring-beans:6.0.8 (*)
+          +--- org.springframework:spring-context:6.0.8 (*)
+          +--- org.springframework:spring-core:6.0.8 (*)
+          +--- org.springframework:spring-expression:6.0.8 (*)
+          \--- org.springframework:spring-web:6.0.8 (*)
+
+runtimeElements - Elements of runtime for main. (n)
+No dependencies
+
+runtimeOnly - Runtime only dependencies for source set 'main'. (n)
+No dependencies
+
+testAnnotationProcessor - Annotation processors and their dependencies for source set 'test'.
+No dependencies
+
+testCompileClasspath - Compile classpath for source set 'test'.
++--- org.springframework.boot:spring-boot-starter-web -> 3.0.6
+|    +--- org.springframework.boot:spring-boot-starter:3.0.6
+|    |    +--- org.springframework.boot:spring-boot:3.0.6
+|    |    |    +--- org.springframework:spring-core:6.0.8
+|    |    |    |    \--- org.springframework:spring-jcl:6.0.8
+|    |    |    \--- org.springframework:spring-context:6.0.8
+|    |    |         +--- org.springframework:spring-aop:6.0.8
+|    |    |         |    +--- org.springframework:spring-beans:6.0.8
+|    |    |         |    |    \--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         |    \--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         +--- org.springframework:spring-beans:6.0.8 (*)
+|    |    |         +--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         \--- org.springframework:spring-expression:6.0.8
+|    |    |              \--- org.springframework:spring-core:6.0.8 (*)
+|    |    +--- org.springframework.boot:spring-boot-autoconfigure:3.0.6
+|    |    |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-logging:3.0.6
+|    |    |    +--- ch.qos.logback:logback-classic:1.4.7
+|    |    |    |    +--- ch.qos.logback:logback-core:1.4.7
+|    |    |    |    \--- org.slf4j:slf4j-api:2.0.4 -> 2.0.7
+|    |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.19.0
+|    |    |    |    +--- org.slf4j:slf4j-api:1.7.36 -> 2.0.7
+|    |    |    |    \--- org.apache.logging.log4j:log4j-api:2.19.0
+|    |    |    \--- org.slf4j:jul-to-slf4j:2.0.7
+|    |    |         \--- org.slf4j:slf4j-api:2.0.7
+|    |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+|    |    +--- org.springframework:spring-core:6.0.8 (*)
+|    |    \--- org.yaml:snakeyaml:1.33
+|    +--- org.springframework.boot:spring-boot-starter-json:3.0.6
+|    |    +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+|    |    +--- org.springframework:spring-web:6.0.8
+|    |    |    +--- org.springframework:spring-beans:6.0.8 (*)
+|    |    |    +--- org.springframework:spring-core:6.0.8 (*)
+|    |    |    \--- io.micrometer:micrometer-observation:1.10.6
+|    |    |         \--- io.micrometer:micrometer-commons:1.10.6
+|    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2
+|    |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2 (c)
+|    |    |    |         \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2 (c)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2
+|    |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2
+|    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |         \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    +--- org.springframework.boot:spring-boot-starter-tomcat:3.0.6
+|    |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+|    |    +--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+|    |    +--- org.apache.tomcat.embed:tomcat-embed-el:10.1.8
+|    |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:10.1.8
+|    |         \--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+|    +--- org.springframework:spring-web:6.0.8 (*)
+|    \--- org.springframework:spring-webmvc:6.0.8
+|         +--- org.springframework:spring-aop:6.0.8 (*)
+|         +--- org.springframework:spring-beans:6.0.8 (*)
+|         +--- org.springframework:spring-context:6.0.8 (*)
+|         +--- org.springframework:spring-core:6.0.8 (*)
+|         +--- org.springframework:spring-expression:6.0.8 (*)
+|         \--- org.springframework:spring-web:6.0.8 (*)
+\--- org.springframework.boot:spring-boot-starter-test -> 3.0.6
+     +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+     +--- org.springframework.boot:spring-boot-test:3.0.6
+     |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+     +--- org.springframework.boot:spring-boot-test-autoconfigure:3.0.6
+     |    +--- org.springframework.boot:spring-boot:3.0.6 (*)
+     |    +--- org.springframework.boot:spring-boot-test:3.0.6 (*)
+     |    \--- org.springframework.boot:spring-boot-autoconfigure:3.0.6 (*)
+     +--- com.jayway.jsonpath:json-path:2.7.0
+     |    +--- net.minidev:json-smart:2.4.7 -> 2.4.10
+     |    |    \--- net.minidev:accessors-smart:2.4.9
+     |    |         \--- org.ow2.asm:asm:9.3
+     |    \--- org.slf4j:slf4j-api:1.7.33 -> 2.0.7
+     +--- jakarta.xml.bind:jakarta.xml.bind-api:4.0.0
+     |    \--- jakarta.activation:jakarta.activation-api:2.1.0 -> 2.1.1
+     +--- org.assertj:assertj-core:3.23.1
+     |    \--- net.bytebuddy:byte-buddy:1.12.10 -> 1.12.23
+     +--- org.hamcrest:hamcrest:2.2
+     +--- org.junit.jupiter:junit-jupiter:5.9.2
+     |    +--- org.junit:junit-bom:5.9.2
+     |    |    +--- org.junit.jupiter:junit-jupiter:5.9.2 (c)
+     |    |    +--- org.junit.jupiter:junit-jupiter-api:5.9.2 (c)
+     |    |    +--- org.junit.jupiter:junit-jupiter-params:5.9.2 (c)
+     |    |    \--- org.junit.platform:junit-platform-commons:1.9.2 (c)
+     |    +--- org.junit.jupiter:junit-jupiter-api:5.9.2
+     |    |    +--- org.junit:junit-bom:5.9.2 (*)
+     |    |    +--- org.opentest4j:opentest4j:1.2.0
+     |    |    +--- org.junit.platform:junit-platform-commons:1.9.2
+     |    |    |    +--- org.junit:junit-bom:5.9.2 (*)
+     |    |    |    \--- org.apiguardian:apiguardian-api:1.1.2
+     |    |    \--- org.apiguardian:apiguardian-api:1.1.2
+     |    \--- org.junit.jupiter:junit-jupiter-params:5.9.2
+     |         +--- org.junit:junit-bom:5.9.2 (*)
+     |         +--- org.junit.jupiter:junit-jupiter-api:5.9.2 (*)
+     |         \--- org.apiguardian:apiguardian-api:1.1.2
+     +--- org.mockito:mockito-core:4.8.1
+     |    +--- net.bytebuddy:byte-buddy:1.12.16 -> 1.12.23
+     |    \--- net.bytebuddy:byte-buddy-agent:1.12.16 -> 1.12.23
+     +--- org.mockito:mockito-junit-jupiter:4.8.1
+     |    \--- org.mockito:mockito-core:4.8.1 (*)
+     +--- org.skyscreamer:jsonassert:1.5.1
+     |    \--- com.vaadin.external.google:android-json:0.0.20131108.vaadin1
+     +--- org.springframework:spring-core:6.0.8 (*)
+     +--- org.springframework:spring-test:6.0.8
+     |    \--- org.springframework:spring-core:6.0.8 (*)
+     \--- org.xmlunit:xmlunit-core:2.9.1
+
+testCompileOnly - Compile only dependencies for source set 'test'. (n)
+No dependencies
+
+testImplementation - Implementation only dependencies for source set 'test'. (n)
+\--- org.springframework.boot:spring-boot-starter-test (n)
+
+testResultsElementsForTest - Directory containing binary results of running tests for the test Test Suite's test target. (n)
+No dependencies
+
+testRuntimeClasspath - Runtime classpath of source set 'test'.
++--- org.springframework.boot:spring-boot-starter-web -> 3.0.6
+|    +--- org.springframework.boot:spring-boot-starter:3.0.6
+|    |    +--- org.springframework.boot:spring-boot:3.0.6
+|    |    |    +--- org.springframework:spring-core:6.0.8
+|    |    |    |    \--- org.springframework:spring-jcl:6.0.8
+|    |    |    \--- org.springframework:spring-context:6.0.8
+|    |    |         +--- org.springframework:spring-aop:6.0.8
+|    |    |         |    +--- org.springframework:spring-beans:6.0.8
+|    |    |         |    |    \--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         |    \--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         +--- org.springframework:spring-beans:6.0.8 (*)
+|    |    |         +--- org.springframework:spring-core:6.0.8 (*)
+|    |    |         \--- org.springframework:spring-expression:6.0.8
+|    |    |              \--- org.springframework:spring-core:6.0.8 (*)
+|    |    +--- org.springframework.boot:spring-boot-autoconfigure:3.0.6
+|    |    |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-logging:3.0.6
+|    |    |    +--- ch.qos.logback:logback-classic:1.4.7
+|    |    |    |    +--- ch.qos.logback:logback-core:1.4.7
+|    |    |    |    \--- org.slf4j:slf4j-api:2.0.4 -> 2.0.7
+|    |    |    +--- org.apache.logging.log4j:log4j-to-slf4j:2.19.0
+|    |    |    |    +--- org.slf4j:slf4j-api:1.7.36 -> 2.0.7
+|    |    |    |    \--- org.apache.logging.log4j:log4j-api:2.19.0
+|    |    |    \--- org.slf4j:jul-to-slf4j:2.0.7
+|    |    |         \--- org.slf4j:slf4j-api:2.0.7
+|    |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+|    |    +--- org.springframework:spring-core:6.0.8 (*)
+|    |    \--- org.yaml:snakeyaml:1.33
+|    +--- org.springframework.boot:spring-boot-starter-json:3.0.6
+|    |    +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+|    |    +--- org.springframework:spring-web:6.0.8
+|    |    |    +--- org.springframework:spring-beans:6.0.8 (*)
+|    |    |    +--- org.springframework:spring-core:6.0.8 (*)
+|    |    |    \--- io.micrometer:micrometer-observation:1.10.6
+|    |    |         \--- io.micrometer:micrometer-commons:1.10.6
+|    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2
+|    |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2 (c)
+|    |    |    |         +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2 (c)
+|    |    |    |         \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2 (c)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2
+|    |    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    +--- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.14.2
+|    |    |    +--- com.fasterxml.jackson.core:jackson-annotations:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |    |    +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |    |    \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    |    \--- com.fasterxml.jackson.module:jackson-module-parameter-names:2.14.2
+|    |         +--- com.fasterxml.jackson.core:jackson-core:2.14.2 (*)
+|    |         +--- com.fasterxml.jackson.core:jackson-databind:2.14.2 (*)
+|    |         \--- com.fasterxml.jackson:jackson-bom:2.14.2 (*)
+|    +--- org.springframework.boot:spring-boot-starter-tomcat:3.0.6
+|    |    +--- jakarta.annotation:jakarta.annotation-api:2.1.1
+|    |    +--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+|    |    +--- org.apache.tomcat.embed:tomcat-embed-el:10.1.8
+|    |    \--- org.apache.tomcat.embed:tomcat-embed-websocket:10.1.8
+|    |         \--- org.apache.tomcat.embed:tomcat-embed-core:10.1.8
+|    +--- org.springframework:spring-web:6.0.8 (*)
+|    \--- org.springframework:spring-webmvc:6.0.8
+|         +--- org.springframework:spring-aop:6.0.8 (*)
+|         +--- org.springframework:spring-beans:6.0.8 (*)
+|         +--- org.springframework:spring-context:6.0.8 (*)
+|         +--- org.springframework:spring-core:6.0.8 (*)
+|         +--- org.springframework:spring-expression:6.0.8 (*)
+|         \--- org.springframework:spring-web:6.0.8 (*)
+\--- org.springframework.boot:spring-boot-starter-test -> 3.0.6
+     +--- org.springframework.boot:spring-boot-starter:3.0.6 (*)
+     +--- org.springframework.boot:spring-boot-test:3.0.6
+     |    \--- org.springframework.boot:spring-boot:3.0.6 (*)
+     +--- org.springframework.boot:spring-boot-test-autoconfigure:3.0.6
+     |    +--- org.springframework.boot:spring-boot:3.0.6 (*)
+     |    +--- org.springframework.boot:spring-boot-test:3.0.6 (*)
+     |    \--- org.springframework.boot:spring-boot-autoconfigure:3.0.6 (*)
+     +--- com.jayway.jsonpath:json-path:2.7.0
+     |    +--- net.minidev:json-smart:2.4.7 -> 2.4.10
+     |    |    \--- net.minidev:accessors-smart:2.4.9
+     |    |         \--- org.ow2.asm:asm:9.3
+     |    \--- org.slf4j:slf4j-api:1.7.33 -> 2.0.7
+     +--- jakarta.xml.bind:jakarta.xml.bind-api:4.0.0
+     |    \--- jakarta.activation:jakarta.activation-api:2.1.0 -> 2.1.1
+     +--- org.assertj:assertj-core:3.23.1
+     |    \--- net.bytebuddy:byte-buddy:1.12.10 -> 1.12.23
+     +--- org.hamcrest:hamcrest:2.2
+     +--- org.junit.jupiter:junit-jupiter:5.9.2
+     |    +--- org.junit:junit-bom:5.9.2
+     |    |    +--- org.junit.jupiter:junit-jupiter:5.9.2 (c)
+     |    |    +--- org.junit.jupiter:junit-jupiter-api:5.9.2 (c)
+     |    |    +--- org.junit.jupiter:junit-jupiter-engine:5.9.2 (c)
+     |    |    +--- org.junit.jupiter:junit-jupiter-params:5.9.2 (c)
+     |    |    +--- org.junit.platform:junit-platform-commons:1.9.2 (c)
+     |    |    \--- org.junit.platform:junit-platform-engine:1.9.2 (c)
+     |    +--- org.junit.jupiter:junit-jupiter-api:5.9.2
+     |    |    +--- org.junit:junit-bom:5.9.2 (*)
+     |    |    +--- org.opentest4j:opentest4j:1.2.0
+     |    |    \--- org.junit.platform:junit-platform-commons:1.9.2
+     |    |         \--- org.junit:junit-bom:5.9.2 (*)
+     |    +--- org.junit.jupiter:junit-jupiter-params:5.9.2
+     |    |    +--- org.junit:junit-bom:5.9.2 (*)
+     |    |    \--- org.junit.jupiter:junit-jupiter-api:5.9.2 (*)
+     |    \--- org.junit.jupiter:junit-jupiter-engine:5.9.2
+     |         +--- org.junit:junit-bom:5.9.2 (*)
+     |         +--- org.junit.platform:junit-platform-engine:1.9.2
+     |         |    +--- org.junit:junit-bom:5.9.2 (*)
+     |         |    +--- org.opentest4j:opentest4j:1.2.0
+     |         |    \--- org.junit.platform:junit-platform-commons:1.9.2 (*)
+     |         \--- org.junit.jupiter:junit-jupiter-api:5.9.2 (*)
+     +--- org.mockito:mockito-core:4.8.1
+     |    +--- net.bytebuddy:byte-buddy:1.12.16 -> 1.12.23
+     |    +--- net.bytebuddy:byte-buddy-agent:1.12.16 -> 1.12.23
+     |    \--- org.objenesis:objenesis:3.2
+     +--- org.mockito:mockito-junit-jupiter:4.8.1
+     |    +--- org.mockito:mockito-core:4.8.1 (*)
+     |    \--- org.junit.jupiter:junit-jupiter-api:5.9.1 -> 5.9.2 (*)
+     +--- org.skyscreamer:jsonassert:1.5.1
+     |    \--- com.vaadin.external.google:android-json:0.0.20131108.vaadin1
+     +--- org.springframework:spring-core:6.0.8 (*)
+     +--- org.springframework:spring-test:6.0.8
+     |    \--- org.springframework:spring-core:6.0.8 (*)
+     \--- org.xmlunit:xmlunit-core:2.9.1
+
+testRuntimeOnly - Runtime only dependencies for source set 'test'. (n)
+No dependencies
+
+(c) - dependency constraint
+(*) - dependencies omitted (listed previously)
+
+(n) - Not resolved (configuration is not meant to be resolved)
+
+A web-based, searchable dependency report is available by adding the --scan option.
+
+BUILD SUCCESSFUL in 2s
+1 actionable task: 1 executed
+```
+
+
+### bootstraping
+
 ```console
 $ cd demo_boot3.0.6_gradle_groovy_java17_jar__web
 $ LOGGING_LEVEL_ROOT=TRACE ./gradlew bootRun
