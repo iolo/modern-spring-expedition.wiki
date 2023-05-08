@@ -20,6 +20,9 @@ $ choco install openjdk --version=17.0
 
 ```console
 $ brew install openjdk@17
+$ ln -sfn $(brew --prefix openjdk@17)/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-17.jdk
+$ export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+$ export PATH=$JAVA_HOME/bin:$PATH
 ```
 
 see https://formulae.brew.sh/formula/openjdk
